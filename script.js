@@ -32,3 +32,23 @@ function animate(t){
  requestAnimationFrame(animate);
 }
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches)requestAnimationFrame(animate);
+observer.observe(document.querySelector('footer'));
+document.querySelectorAll('article,.voices a,.row,details').forEach(el=>{
+ el.style.setProperty('--delay',Array.from(el.parentNode.children).indexOf(el)*.065+'s');
+});
+const rail=document.querySelector('.rail');
+const choices=[...rail.querySelectorAll('[data-hue]')];
+let active=-1;
+function preview(index){
+ active=(index+choices.length)%choices.length;
+ const chosen=choices[active];
+ choices.forEach(btn=>btn.setAttribute('aria-pressed',btn===chosen));
+ const list=chosen.parentElement;
+ list.scrollLeft+=chosen.getBoundingClientRect().left-list.getBoundingClientRect().left-(list.clientWidth-chosen.offsetWidth)/2;
+ const themes=document.querySelector('#themes');
+ themes.style.setProperty('--hue',chosen.dataset.hue+'deg');
+ themes.querySelectorAll('img').forEach(img=>img.style.filter=active===2?'grayscale(1)':'');
+}
+choices.forEach((btn,i)=>btn.onclick=()=>preview(i));
+rail.firstElementChild.onclick=()=>preview(active<0?-1:active-1);
+rail.lastElementChild.onclick=()=>preview(active+1);
