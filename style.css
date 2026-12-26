@@ -24,7 +24,7 @@ label:has(:focus-visible){outline:2px solid #92ecff}
 #themes:has([value="310"]:checked){--hue:310deg}
 .duo{display:flex;justify-content:space-evenly;align-items:center;height:285px;border:1px solid #394864;border-radius:18px;background:radial-gradient(ellipse at 25% 55%,#164571,transparent 55%),radial-gradient(ellipse at 77% 50%,#61241f,transparent 55%),#111b2e}
 .duo label{width:44%;padding:12px 0;font-size:14px;color:#adc0d8;transition:.45s}
-.duo img{display:block;height:204px;max-width:95%;margin:0 auto 12px;border-radius:17px;box-shadow:0 0 0 3px #090e18,0 0 0 4px #8594a6,0 12px 22px #0008;object-fit:contain}
+.duo img{width:auto;display:block;height:204px;max-width:95%;margin:0 auto 12px;border-radius:17px;box-shadow:0 0 0 3px #090e18,0 0 0 4px #8594a6,0 12px 22px #0008;object-fit:contain}
 .duo label:has(:checked),.duo label:hover{color:white;transform:scale(1.09);text-shadow:0 0 12px #5bdfff}
 #reviews,#faq,#compare>div{min-width:0}
 .sample{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:#b0bfd6;margin:18px 0 10px;gap:8px}
