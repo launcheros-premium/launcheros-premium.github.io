@@ -45,3 +45,63 @@ label:has(:focus-visible){outline:2px solid #92ecff}
 @supports(animation-timeline:view()){section article,.duo,details,footer{animation:enter linear both;animation-timeline:view();animation-range:entry 0% entry 40%}}
 @media(max-width:850px){header{flex-wrap:wrap;gap:10px}header nav{display:flex;width:100%;order:3;overflow:auto;white-space:nowrap;padding:4px 0;font-size:13px}html{scroll-padding-top:125px}.brand{margin:auto}.rail div{padding:3px}}
 @media(prefers-reduced-motion:reduce){.window{overflow:auto}.track>div+div,.sample label{display:none}}
+/* Responsive layout */
+html{scroll-padding-top:110px}
+img{max-width:100%}
+section,.pair>*,.features>*,.rail div,.install>*{min-width:0}
+section h2,article,summary,footer{overflow-wrap:anywhere}
+.plan{height:auto;min-height:285px}
+.plan article{display:grid;grid-template-columns:1fr auto;align-items:center}
+.plan .row{grid-column:1/-1;display:flex;justify-content:space-between;gap:8px}
+#compare>div{display:flex;flex-direction:column}
+.duo,.plan{flex:1;min-height:285px}
+.install{gap:10px}
+.rail div{scrollbar-width:thin;padding:5px}
+.rail label{min-height:40px;display:flex;align-items:center}
+@media(max-width:1020px){
+header{flex-wrap:wrap;gap:10px;padding:10px 15px}
+header nav{order:3;width:100%;display:flex;justify-content:space-evenly;gap:12px;padding:5px 0}
+html{scroll-padding-top:145px}
+.brand{margin:0}.blue{margin-left:auto}
+.features{grid-template-columns:repeat(2,minmax(0,1fr))}
+.preview{max-width:265px;margin:auto}
+#community,#compare{gap:20px}
+}
+@media(max-width:850px){
+#compare,#community{gap:38px}
+.hero{padding-top:36px}
+.hero h1{font-size:5.6vw}
+#themes .pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+#themes h3{font-size:15px}
+.plan aside{width:36%}
+}
+@media(max-width:650px){
+header{top:5px;padding:8px 10px}
+.brand{margin:auto}.blue{display:none}
+header nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0;text-align:center;font-size:13px;padding:0}
+nav a{padding:8px 0}
+html{scroll-padding-top:156px}
+#themes .pair{grid-template-columns:1fr}
+.hero h1{font-size:5.85vw}
+.hero p{font-size:15px}
+.actions,.chips,footer{flex-wrap:wrap}
+.actions{gap:8px;margin:20px auto;width:96%}
+.actions .glass{padding:14px 9px;font-size:13px}
+.scene{width:116%;margin-left:-8%}
+.chips a{padding:8px 9px;font-size:12px}
+.plan{font-size:14px}
+.plan aside{width:35%}
+.install{padding:14px;grid-template-columns:1fr 78px}
+.install h2{font-size:19px}
+footer{justify-content:center;margin-top:42px}
+}
+@media(max-width:440px){
+.plan{flex-direction:column}.plan aside{width:100%;padding:14px}.plan aside a{padding:10px 22px;align-self:center}
+.features ul{font-size:13px}
+.hero strong{letter-spacing:.5px}
+.chips{gap:4px}.chips a{font-size:11px;padding:7px}
+.duo img{height:auto;width:96px;max-height:226px}
+.install .play{padding:6px 8px;font-size:15px}
+}
+@media(max-width:360px){.actions{flex-direction:column}.features{grid-template-columns:1fr}.chips a{padding:6px 4px}.install{grid-template-columns:1fr 62px}}
+@media(max-height:500px){header{position:relative;top:0}html{scroll-padding-top:12px}}
