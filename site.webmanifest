@@ -1,0 +1,14 @@
+{
+  "name": "Launcher OS Premium",
+  "short_name": "Launcher OS",
+  "start_url": "/",
+  "display": "browser",
+  "theme_color": "#0e1423",
+  "icons": [
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
